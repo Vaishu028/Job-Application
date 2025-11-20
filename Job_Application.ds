@@ -1,0 +1,1618 @@
+/*
+ * Author       : zappyworkssoftwaresolutionsi
+ * Generated on : 20-Nov-2025 10:58:52
+ * Version      : 1.0
+ */
+ application "Job Application"
+ {
+ 	date format = "dd-MMM-yyyy"
+ 	time zone = "Asia/Kolkata"
+ 	time format = "24-hr"
+ 	forms
+	{
+		form job_application
+		{
+			displayname = "job application"
+			success message = "Job Application Added Successfully"
+			Section
+			(
+				type = section
+	 			row = 1
+	 			column = 0   
+				width = medium
+			)
+			must have Candidate_Name
+			(
+    			type = text
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have DOB
+			(
+    			type = date
+				alloweddays = 0,1,2,3,4,5,6
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have Age
+			(
+				type = number
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have Gender
+			(
+				type = radiobuttons
+				maxchar = 100
+				values = {"Male","Female","others"}
+				layout = 3
+				sortorder = ascending
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have Phone_Number1
+			(
+    			type = phonenumber
+				displayname = "Phone Number"
+	 			row = 1
+	 			column = 1   
+				width = medium
+				personal data = true
+			)
+			must have Blod_Group
+			(
+				type = radiobuttons
+				displayname = "Blood Group"
+				maxchar = 100
+				values = {"A+","A-","B+","B-","O+","O-","AB+","AB-"}
+				layout = 3
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have Communication_Address
+			(
+    			type = address
+				displayname = "Communication Address"
+     			capture_coordinates = true
+     			adjust_using_map = false
+     			address_line_1
+     			(
+	     			  type = address_line_1
+	     			  displayname = "Address Line 1"
+     			) 
+     			address_line_2
+     			(
+	     			  type = address_line_2
+	     			  displayname = "Address Line 2"
+     			) 
+     			district_city
+     			(
+	     			  type = district_city
+	     			  displayname = "City / District"
+     			) 
+     			state_province
+     			(
+	     			  type = state_province
+	     			  displayname = "State / Province"
+     			) 
+     			postal_Code
+     			(
+	     			  type = postal_Code
+	     			  displayname = "Postal Code"
+     			) 
+     			country
+     			(
+	     			  type = country
+	     			  displayname = "Country"
+     			) 
+     			latitude
+     			(
+	     			  type = latitude
+	     			  displayname = "latitude"
+	     			 visibility = false
+     			) 
+     			longitude
+     			(
+	     			  type = longitude
+	     			  displayname = "longitude"
+	     			 visibility = false
+     			) 
+	 			row = 1
+	 			column = 1   
+				width = medium
+				personal data = true
+			)
+			Same_as_Communication_Address
+			(
+    			type = checkbox
+				displayname = "Same as Communication Address"
+				initial value = false
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Permanent_Address
+			(
+    			type = address
+				displayname = "Permanent Address"
+     			capture_coordinates = true
+     			adjust_using_map = false
+     			address_line_1
+     			(
+	     			  type = address_line_1
+	     			  displayname = "Address Line 1"
+     			) 
+     			address_line_2
+     			(
+	     			  type = address_line_2
+	     			  displayname = "Address Line 2"
+     			) 
+     			district_city
+     			(
+	     			  type = district_city
+	     			  displayname = "City / District"
+     			) 
+     			state_province
+     			(
+	     			  type = state_province
+	     			  displayname = "State / Province"
+     			) 
+     			postal_Code
+     			(
+	     			  type = postal_Code
+	     			  displayname = "Postal Code"
+     			) 
+     			country
+     			(
+	     			  type = country
+	     			  displayname = "Country"
+     			) 
+     			latitude
+     			(
+	     			  type = latitude
+	     			  displayname = "latitude"
+	     			 visibility = false
+     			) 
+     			longitude
+     			(
+	     			  type = longitude
+	     			  displayname = "longitude"
+	     			 visibility = false
+     			) 
+	 			row = 1
+	 			column = 1   
+				width = medium
+				personal data = true
+			)
+			must have Qualification
+			(
+				type = grid
+				School_Or_Institution
+				(
+    				type = text
+					displayname = "School Or Insitution"
+					width = medium
+				)
+				Degree
+				(
+    				type = text
+					width = medium
+				)
+				Course_Name
+				(
+    				type = text
+					displayname = "Course Name"
+					width = medium
+				)
+				Passed_Out_Year
+				(
+					type = number
+					displayname = "Passed Out Year"
+					width = medium
+				)
+				Percentage_Cgpa
+				(
+					type = decimal
+					displayname = "Percentage/Cgpa"
+					width = medium
+				)
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Section1
+			(
+				type = section
+				displayname = "Section"
+	 			row = 3
+	 			column = 0   
+				width = medium
+			)
+			must have Are_you_Fresher_or_Experienced
+			(
+				type = radiobuttons
+				displayname = "Are you Fresher or Experienced ?"
+				maxchar = 100
+				values = {"Fresher","Experienced"}
+				initial value = "Fresher"
+	 			row = 3
+	 			column = 1   
+				width = medium
+			)
+			Experience
+			(
+				type = grid
+				Company_name
+				(
+    				type = text
+					displayname = "Company name"
+					width = medium
+				)
+				Job_Role
+				(
+    				type = text
+					displayname = "Job Role"
+					width = medium
+				)
+				year_of_experince
+				(
+					type = number
+					displayname = "year of experince"
+					width = medium
+				)
+	 			row = 4
+	 			column = 1   
+				width = medium
+			)
+			Section2
+			(
+				type = section
+				displayname = "Section"
+	 			row = 5
+	 			column = 0   
+				width = medium
+			)
+			must have Job_Title
+			(
+				type = picklist	
+				displayname = "Job Title"
+				values  = Job_opening.ID
+    			displayformat = [Job_Title]
+				sortorder = ascending
+	 			row = 5
+	 			column = 1   
+				width = medium
+			)
+			Section3
+			(
+				type = section
+				displayname = "Section"
+	 			row = 6
+	 			column = 0   
+				width = medium
+			)
+			must have Job_opening
+			(
+				type = picklist	
+				displayname = "Job opening"
+				values  = Job_opening[ID == input.Job_Title].ID
+    			displayformat = [Job_Description1]
+				sortorder = ascending
+	 			row = 6
+	 			column = 1   
+				width = medium
+			)
+			Section4
+			(
+				type = section
+				displayname = "Section"
+	 			row = 7
+	 			column = 0   
+				width = medium
+			)
+			must have Resume_upload
+			(
+    			type = upload file
+				displayname = "Resume upload"
+				browse = local_drive
+	 			row = 7
+	 			column = 1   
+				width = medium
+			)
+			Section5
+			(
+				type = section
+				displayname = "Section"
+	 			row = 8
+	 			column = 0   
+				width = medium
+			)
+			must have Decision_box
+			(
+    			type = checkbox
+				displayname = "Decision box"
+				initial value = false
+    			description
+    			[
+    				type = help_text
+    			 	message = "I hereby declare that all the information submitted by me in the application form is correct, true and valid."
+    			]
+	 			row = 8
+	 			column = 1   
+				width = medium
+			)
+			Section6
+			(
+				type = section
+				displayname = "Section"
+	 			row = 9
+	 			column = 0   
+				width = medium
+			)
+			Application_Number
+			(
+    			type = text
+				displayname = "Application Number"
+	 			row = 9
+	 			column = 1   
+				width = medium
+			)
+			Auto_Number
+			(
+    			type = autonumber
+				displayname = "Auto Number"
+				start index = 100
+	 			row = 9
+	 			column = 1   
+				width = medium
+			)
+			Applicant_status
+			(
+				type = section
+				displayname = "Applicant status"
+	 			row = 10
+	 			column = 0   
+				width = medium
+			)
+			Applicant_status1
+			(
+    			type = text
+				displayname = "Applicant status"
+				initial value = "Applied"
+	 			row = 10
+	 			column = 1   
+				width = medium
+			)
+	
+			actions
+			{
+				on add
+				{
+					submit
+					(
+   						type = submit
+   						displayname = "Submit"
+					)
+					reset
+					(
+   						type = reset
+   						displayname = "Reset"
+					)
+				}
+				on edit
+				{
+					update
+					(
+   						type = submit
+   						displayname = "Update"
+					)
+					cancel
+					(
+   						type = cancel
+   						displayname = "Cancel"
+					)
+				}
+			}
+			blueprint components
+			{
+				stages = {"Stage1","Stage2","Stage3","Applied","Short listed for next round","Assessement","Rejected in assessment","selected for technical interview","Rejected in technical interview","selected in hr round","Rejected in hr round","issued/offer letter","Selected assessment"}
+			}
+		}
+		form Job_opening
+		{
+			displayname = "Job opening"
+			success message = "Job Opening Added Successfully"
+			feature property = 128
+			Section
+			(
+				type = section
+	 			row = 1
+	 			column = 0   
+				width = medium
+			)
+			must have Job_Title
+			(
+    			type = text
+				displayname = "Job Title"
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Job_Description1
+			(
+    			type = text
+				displayname = "Job Description"
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Required_Qualification
+			(
+    			type = text
+				displayname = "Required Qualification"
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			must have No_of_Openings
+			(
+				type = number
+				displayname = "No of Openings"
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+	
+			actions
+			{
+				on add
+				{
+					submit
+					(
+   						type = submit
+   						displayname = "Submit"
+					)
+					reset
+					(
+   						type = reset
+   						displayname = "Reset"
+					)
+				}
+				on edit
+				{
+					update
+					(
+   						type = submit
+   						displayname = "Update"
+					)
+					cancel
+					(
+   						type = cancel
+   						displayname = "Cancel"
+					)
+				}
+			}
+		}
+		form popup
+		{
+			success message = "Data Added Successfully!"
+			Section
+			(
+				type = section
+	 			row = 1
+	 			column = 0   
+				width = medium
+			)
+			Name
+			(
+    			type = text
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Role
+			(
+    			type = text
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Status
+			(
+				type = picklist
+				maxchar = 100
+				values = {"Selected","Rejected"}
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+	
+			actions
+			{
+				on add
+				{
+					submit
+					(
+   						type = submit
+   						displayname = "Submit"
+					)
+					reset
+					(
+   						type = reset
+   						displayname = "Reset"
+					)
+				}
+				on edit
+				{
+					update
+					(
+   						type = submit
+   						displayname = "Update"
+					)
+					cancel
+					(
+   						type = cancel
+   						displayname = "Cancel"
+					)
+				}
+			}
+		}
+	}
+	reports
+	{
+		default list All_Job_Openings
+		{
+			displayName = "All Job Openings"
+			show all rows from Job_opening    
+			(
+				Job_Title as "Job Title"
+				No_of_Openings as "No of Openings"
+				Job_Description1 as "Job Description"
+				Required_Qualification as "Required Qualification"
+			)
+		}
+		default list All_Job_Applications
+		{
+			displayName = "All Job Applications"
+			show all rows from job_application    
+			(
+				Candidate_Name
+				DOB
+				Age
+				Gender
+				Phone_Number1 as "Phone Number"
+				(
+					displayformat = plainnumber 
+					linktodial = enable
+				)
+				Blod_Group as "Blood Group"
+				Permanent_Address  as "Permanent Address"
+	 			(
+	      			displayformat = [address_line_1+""+address_line_2+""+district_city+""+state_province+""+postal_Code+""+country]
+	      			enable = Link_to_Map,Show_As_Text
+	 			)
+				Communication_Address  as "Communication Address"
+	 			(
+	      			displayformat = [address_line_1+""+address_line_2+""+district_city+""+state_province+""+postal_Code+""+country]
+	      			enable = Link_to_Map,Show_As_Text
+	 			)
+				Same_as_Communication_Address as "Same as Communication Address"
+				Are_you_Fresher_or_Experienced as "Are you Fresher or Experienced ?"
+				Experience.Company_name as "Experience"
+				Job_Title as "Job Title"
+				Job_opening as "Job opening"
+				Resume_upload as "Resume upload"
+				Decision_box as "Decision box"
+				Application_Number as "Application Number"
+				Auto_Number as "Auto Number"
+				Applicant_status1 as "Applicant status"
+				Qualification
+				(
+					isLinkEnabled = true
+					field = Qualification.Course_Name + " " + Qualification.Passed_Out_Year
+				)
+				custom action "Applicant status"
+				(
+	  			workflow = applicant_status
+				show action in edit record menu = true
+				column header = "Applicant status"
+				condition = (Are_you_Fresher_or_Experienced == "Fresher" || Applicant_status1 != "Selected")
+				confirmation before execution
+				(
+					message for individual record = "Execute the Applicant status action for this record?"
+					confirm button text = "Yes"		
+					cancel button text = "No"
+				)
+				)
+			)
+		}
+		default list popup_Report
+		{
+			displayName = "popup Report"
+			show all rows from popup    
+			(
+				Name
+				Role
+				Status
+			)
+		}
+	}
+
+
+		workflow
+		{
+		form
+		{
+			calculate_age as "calculate age"
+			{
+				type =  form
+				form = job_application
+				record event = on add
+
+				on user input of DOB
+				{
+					actions 
+					{
+						custom deluge script
+						(
+											if(input.DOB != null)
+										{
+											age = input.DOB.yearsBetween(zoho.currentdate);
+											input.Age = age;
+											if(!(input.Age >= 18 && input.Age <= 28))
+											{
+												alert "Not Eligible. Age should be between 18 and 28.";
+												input.Age = null;
+											}
+										}
+						)
+					}
+				}
+
+			}
+			hide_fields_and_disabled_ as "hide fields and disabled fields"
+			{
+				type =  form
+				form = job_application
+				record event = on add
+
+				field rules
+				{
+					actions 
+					{
+						disable Age;
+					}
+					actions  (Same_as_Communication_Address == true)
+					{
+						disable Permanent_Address;
+					}
+					actions 
+					{
+						hide Application_Number;
+					}
+					actions  (Are_you_Fresher_or_Experienced == "Fresher")
+					{
+						hide Experience;
+					}
+					actions  (Are_you_Fresher_or_Experienced == "Experienced")
+					{
+						show Experience;
+					}
+					actions 
+					{
+					Communication_Address.country="India";
+					}
+					actions 
+					{
+						disable Applicant_status1;
+					}
+					actions 
+					{
+					Applicant_status1="Applied";
+					}
+				}
+
+			}
+			communication_address as "communication address"
+			{
+				type =  form
+				form = job_application
+				record event = on add
+
+				on user input of Same_as_Communication_Address
+				{
+					actions 
+					{
+						custom deluge script
+						(
+											if(input.Same_as_Communication_Address == true)
+										{
+											// 	hide input.Permanent_Address;
+											input.Permanent_Address = input.Communication_Address;
+											// 	disable Permanent_Address ;
+										}
+										else
+										{
+											// 	show input.Permanent_Address;
+											input.Permanent_Address = null;
+										}
+						)
+					}
+				}
+
+			}
+			application_id as "application id"
+			{
+				type =  form
+				form = job_application
+				record event = on add
+
+				on success
+				{
+					actions 
+					{
+						custom deluge script
+						(
+											input.Application_Number = "APP" + input.Auto_Number;
+						)
+					}
+				}
+
+			}
+			no_negative_valuess as "no negative valuess"
+			{
+				type =  form
+				form = Job_opening
+				record event = on add or edit
+
+				on user input of No_of_Openings
+				{
+					actions 
+					{
+						custom deluge script
+						(
+											if(input.No_of_Openings <= 0)
+										{
+											alert "please selact above 0";
+											input.No_of_Openings = null;
+										}
+						)
+					}
+				}
+
+			}
+			no_negative_year as "no negative year"
+			{
+				type =  form
+				form = job_application
+				record event = on add or edit
+
+				on user input of Qualification.Passed_Out_Year
+				{
+				}
+
+			}
+			Send_Email_Form_Propertie as "Send Email - Form Properties"
+			{
+				type =  presuccess
+				form = Job_opening
+					status = inactive
+				on start
+				{
+					actions 
+					{
+						sendmail
+						(
+							from : "zoho.adminuserid"
+							to : "zoho.adminuserid"
+							subject : "Job Application : New entry added"
+							message : "Hello,<br/><br/>A new entry added in 'Job opening' form of 'Job Application' application.<br/><br><br>"
+							attachments : template : _default as inline
+						)
+					}
+				}
+			}
+			mail_sent as "mail sent"
+			{
+				type =  form
+				form = job_application
+				record event = on add or edit
+
+				on success
+				{
+				}
+
+			}
+		}
+
+
+
+
+		blueprint
+		{
+    			srtyui as "srtyui"
+    			{
+        			type = Blueprint
+        			form = job_application
+        			start
+        			{
+            			start stage = "Applied"
+            			chart data
+            			{
+                			from port : B
+                			to port   : T3
+                			position  : "0 0"
+                			path      : [27.849999999999994,36.84,27.849999999999994,46.84,27.849999999999994,48.42,27.849999999999998,48.42,27.849999999999998,50,27.849999999999998,60]
+            			}
+        			}
+        			stages
+        			{
+           			"Applied"
+           			{
+               			chart data
+               			{
+                   			position : "-17.788550822903776 60"
+               			}
+           			}
+           			"Short listed for next round"
+           			{
+               			chart data
+               			{
+                   			position : "-68 142.81840264998158"
+               			}
+           			}
+           			"Assessement"
+           			{
+               			chart data
+               			{
+                   			position : "-140 245.81840264998158"
+               			}
+           			}
+           			"Rejected in assessment"
+           			{
+               			chart data
+               			{
+                   			position : "5 301.8184026499816"
+               			}
+           			}
+           			"selected for technical interview"
+           			{
+               			chart data
+               			{
+                   			position : "-383 395.8184026499816"
+               			}
+           			}
+           			"Rejected in technical interview"
+           			{
+               			chart data
+               			{
+                   			position : "-67.44153025000014 383.8920342376741"
+               			}
+           			}
+           			"selected in hr round"
+           			{
+               			chart data
+               			{
+                   			position : "-502.00246443750024 484.859942997096"
+               			}
+           			}
+           			"Rejected in hr round"
+           			{
+               			chart data
+               			{
+                   			position : "-97.29358096875023 506.30147324709594"
+               			}
+           			}
+           			"issued/offer letter"
+           			{
+               			chart data
+               			{
+                   			position : "-613.2304026093752 584.027020403346"
+               			}
+           			}
+           			"Selected assessment"
+           			{
+               			chart data
+               			{
+                   			position : "-400 306.8184026499816"
+               			}
+           			}
+        			}
+        			transitions
+        			{
+    				cleared_hr_round as "cleared hr round"
+    				{
+         				type = normal
+         				from stage = "selected in hr round"
+         				to stage = "issued/offer letter"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B3
+             				to port   : T2
+             				path      : [-418.8544455359832,536.4677727923176,-418.8544455359832,546.4677727923176,-418.8544455359832,560.2473965978318,-558.7220604592102,560.2473965978318,-558.7220604592102,574.027020403346,-558.7220604592102,584.027020403346]
+        				}
+  				}
+    				profile_verify as "profile verify"
+    				{
+         				type = normal
+         				from stage = "Applied"
+         				to stage = "Short listed for next round"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B3
+             				to port   : T3
+             				path      : [27.849999999999998,111.60782979522162,27.849999999999998,121.60782979522162,27.849999999999998,127.2131162226016,34.922989909817844,127.2131162226016,34.922989909817844,132.81840264998158,34.922989909817844,142.81840264998158]
+        				}
+  				}
+    				reject_hr_round as "reject hr round"
+    				{
+         				type = normal
+         				from stage = "selected for technical interview"
+         				to stage = "Rejected in hr round"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : R1
+             				to port   : L1
+             				path      : [-207.86997782196588,430.0716629455416,-197.86997782196588,430.0716629455416,-152.58177939535807,430.0716629455416,-152.58177939535807,532.1053881447067,-107.29358096875023,532.1053881447067,-97.29358096875023,532.1053881447067]
+        				}
+  				}
+    				Reject_in_assessment as "Reject in assessment"
+    				{
+         				type = normal
+         				from stage = "Assessement"
+         				to stage = "Rejected in assessment"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : R1
+             				to port   : L1
+             				path      : [-15.640897621770577,271.6223175475924,-5.640897621770577,271.6223175475924,-5.3204488108852885,271.6223175475924,-5.3204488108852885,327.6223175475924,-5,327.6223175475924,5,327.6223175475924]
+        				}
+  				}
+    				reject_technical as "reject technical"
+    				{
+         				type = normal
+         				from stage = "Selected assessment"
+         				to stage = "Rejected in technical interview"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : R1
+             				to port   : T1
+             				path      : [-229.42695414032525,332.6223175475924,-219.42695414032525,332.6223175475924,-32.62452602468977,332.6223175475924,-32.62452602468977,353.25717589263326,-32.62452602468977,373.8920342376741,-32.62452602468977,383.8920342376741]
+        				}
+  				}
+    				select as "select"
+    				{
+         				type = normal
+         				from stage = "Short listed for next round"
+         				to stage = "Assessement"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B3
+             				to port   : T3
+             				path      : [34.922989909817844,194.4262324452032,34.922989909817844,204.4262324452032,34.922989909817844,220.1223175475924,-77.8204488108853,220.1223175475924,-77.8204488108853,235.81840264998158,-77.8204488108853,245.81840264998158]
+        				}
+  				}
+    				select_assessment as "select assessment"
+    				{
+         				type = normal
+         				from stage = "Assessement"
+         				to stage = "Selected assessment"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B3
+             				to port   : T4
+             				path      : [-77.8204488108853,297.4262324452032,-77.8204488108853,307.4262324452032,-184.71347707016264,307.4262324452032,-184.71347707016264,296.8184026499816,-289.45130276021683,296.8184026499816,-289.45130276021683,306.8184026499816]
+        				}
+  				}
+    				select_for_hr_round as "select for hr round"
+    				{
+         				type = normal
+         				from stage = "selected for technical interview"
+         				to stage = "selected in hr round"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B2
+             				to port   : T4
+             				path      : [-321.45665927398863,464.3249232411016,-321.45665927398863,474.3249232411016,-321.45665927398863,474.5924331190988,-394.3051059021442,474.5924331190988,-394.3051059021442,474.859942997096,-394.3051059021442,484.859942997096]
+        				}
+  				}
+    				select_in_techical as "select in techical"
+    				{
+         				type = normal
+         				from stage = "Selected assessment"
+         				to stage = "selected for technical interview"
+         				before
+         				{
+         				}
+         				after
+         				{
+         				}
+         				chart data
+         				{
+             				from port : B3
+             				to port   : T2
+             				path      : [-314.71347707016264,358.4262324452032,-314.71347707016264,368.4262324452032,-314.71347707016264,377.1223175475924,-321.45665927398863,377.1223175475924,-321.45665927398863,385.8184026499816,-321.45665927398863,395.8184026499816]
+        				}
+  				}
+        			}
+    			}
+		}
+
+
+		functions
+		{
+			applicant_status as "applicant status"
+			{
+				type =  functions
+				form = job_application
+				execution type = for each record	
+				on start
+				{
+					actions 
+					{
+					on click
+					(
+						openUrl("#Form:popup?Name=" + input.Candidate_Name + "&Role=" + input.Job_Title.Job_Title,"popup window","height=<height>,width=<width>");
+					)
+					}
+				}
+			}
+		}
+	}
+	share_settings
+	{
+			"Read"
+			{
+				name = "Read"
+				type = Users_Permissions
+				permissions = {Chat:true, Predefined:true, ApiAccess:true, PIIAccess:true, ePHIAccess:true}
+				description = "This profile will have read permission for all components\n"
+			}
+			"Write"
+			{
+				name = "Write"
+				type = Users_Permissions
+				permissions = {Chat:true, Predefined:true, ApiAccess:true, PIIAccess:true, ePHIAccess:true}
+				description = "This profile will have write permission for all components\n"
+			}
+			"Developer"
+			{
+				name = "Developer"
+				type = Developer
+				permissions = {Chat:false, Predefined:true, ApiAccess:true, PIIAccess:true, ePHIAccess:true}
+				description = "Developer Profile\n"
+			}
+			"Administrator"
+			{
+				name = "Administrator"
+				type = Users_Permissions
+				permissions = {Chat:true, Predefined:true, ApiAccess:true, PIIAccess:true, ePHIAccess:true}
+				description = "This profile will have all the permissions.\n"
+			}
+			"Customer"
+			{
+				name = "Customer"
+				type = Customer_Portal
+				permissions = {Chat:true, Predefined:true, ApiAccess:true, PIIAccess:true, ePHIAccess:true}
+				description = "This is the default profile having only add and view permission.\n"
+			}
+			roles
+			{
+				"CEO"
+				{
+					description = "User belonging to this role can access data of all other users."
+				}
+			}
+	}
+
+
+	web
+	{
+		forms
+		{
+			form job_application
+			{
+				label placement = left
+			}
+			form Job_opening
+			{
+				label placement = left
+			}
+			form popup
+			{
+				label placement = left
+			}
+		}
+		reports
+		{
+			report All_Job_Openings
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = -1
+						datablock1
+						(
+							layout type = -1
+							fields
+							(
+								Job_Title as "Job Title"
+								No_of_Openings as "No of Openings"
+								Job_Description1 as "Job Description"
+								Required_Qualification as "Required Qualification"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on click
+						(
+							View Record   	   
+    					)
+						on right click
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Job_Title as "Job Title"
+								No_of_Openings as "No of Openings"
+								Job_Description1 as "Job Description"
+								Required_Qualification as "Required Qualification"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+			report All_Job_Applications
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = -1
+						datablock1
+						(
+							layout type = -1
+							fields
+							(
+								Candidate_Name
+								DOB
+								Age
+								Gender
+								Phone_Number1 as "Phone Number"
+								Blod_Group as "Blood Group"
+								Permanent_Address as "Permanent Address"
+								Communication_Address as "Communication Address"
+								Qualification.Course_Name as "Qualification"
+								Are_you_Fresher_or_Experienced as "Are you Fresher or Experienced ?"
+								Experience.Company_name as "Experience"
+								Applicant_status1 as "Applicant status"
+								"Applicant status"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on click
+						(
+							View Record   	   
+    					)
+						on right click
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Candidate_Name
+								DOB
+								Age
+								Gender
+								Phone_Number1 as "Phone Number"
+								Blod_Group as "Blood Group"
+								Permanent_Address as "Permanent Address"
+								Communication_Address as "Communication Address"
+								Same_as_Communication_Address as "Same as Communication Address"
+								Qualification.Course_Name as "Qualification"
+								Are_you_Fresher_or_Experienced as "Are you Fresher or Experienced ?"
+								Experience.Company_name as "Experience"
+								Job_Title as "Job Title"
+								Job_opening as "Job opening"
+								Resume_upload as "Resume upload"
+								Decision_box as "Decision box"
+								Application_Number as "Application Number"
+								Auto_Number as "Auto Number"
+								Applicant_status1 as "Applicant status"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+			report popup_Report
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = -1
+						datablock1
+						(
+							layout type = -1
+							fields
+							(
+								Name
+								Role
+								Status
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on click
+						(
+							View Record   	   
+    					)
+						on right click
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Name
+								Role
+								Status
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+		}
+		menu
+		{
+			space Space
+			{
+				displayname = "Space"
+				icon = "objects-spaceship"
+
+				section Job_Openings
+				{
+					displayname = "Job Openings"
+					icon = "users-2-a-time"
+					form  Job_opening
+					{
+						icon = "users-2-a-time"
+					}
+					report All_Job_Openings
+					{
+						icon = "tech-desktop"
+					}
+				}
+				section App_Preferences
+				{
+					displayname = "App Preferences"
+					icon = "design-app"
+					systemcomponent
+					{
+						type = localization
+						displayname = "Language Selection"
+						icon = "education-language"
+					}
+					systemcomponent
+					{
+						type = connection
+						displayname = "Integrations"
+						icon = "tech-2-connection"
+					}
+				}
+				section Approvals
+				{
+					displayname = "Approvals"
+					icon = "ui-2-hourglass"
+					systemcomponent
+					{
+						type = approval
+						approval status = pending
+						displayname = "Pending Tasks"
+						icon = "ui-2-hourglass"
+					}
+					systemcomponent
+					{
+						type = approval
+						approval status = completed
+						displayname = "Completed Tasks"
+						icon = "design-todo"
+					}
+				}
+				section SharedAnalytics_Section
+				{
+					type = shared_user_report_section
+					displayname = "Reports"
+					icon = "business-chart-bar-33"
+				}
+				section Job_Applications
+				{
+					displayname = "Job Applications"
+					icon = "users-2-a-time"
+					form  job_application
+					{
+						icon = "users-2-a-time"
+					}
+					report All_Job_Applications
+					{
+						icon = "tech-desktop"
+					}
+				}
+				section popup
+				{
+					displayname = "popup"
+					icon = "tech-desktop"
+					form  popup
+					{
+						icon = "tech-desktop"
+					}
+					report popup_Report
+					{
+						icon = "tech-desktop"
+					}
+				}
+			}
+			preference
+			{
+				icon
+				{
+					style = outline
+				}
+			}
+		}
+		customize
+		{
+			new theme = 11
+			font = "lato"
+			color options
+			{
+				color = "1"
+			}
+			logo
+			{
+				preference = "none"
+				placement = "left"
+			}
+		}
+	}
+	phone
+	{
+		forms
+		{
+			form job_application
+			{
+				label placement = auto
+			}
+			form Job_opening
+			{
+				label placement = auto
+			}
+			form popup
+			{
+				label placement = auto
+			}
+		}
+		customize
+		{
+			layout = slidingpane
+			font = "default"
+			style = "3"
+			color options
+			{
+				color = yellow
+			}
+			logo
+			{
+				preference = "none"
+			}
+		}
+	}
+	tablet
+	{
+		forms
+		{
+			form job_application
+			{
+				label placement = auto
+			}
+			form Job_opening
+			{
+				label placement = auto
+			}
+			form popup
+			{
+				label placement = auto
+			}
+		}
+		customize
+		{
+			layout = slidingpane
+			font = "default"
+			style = "3"
+			color options
+			{
+				color = yellow
+			}
+			logo
+			{
+				preference = "none"
+			}
+		}
+	}
+	translation
+{
+{"Language_Settings":{"LANGAGUE_WITH_LOGIN":"browser"}}
+}
+}
